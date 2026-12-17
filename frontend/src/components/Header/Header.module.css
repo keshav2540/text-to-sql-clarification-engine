@@ -1,0 +1,98 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 24px 10px;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.spark {
+  font-size: 20px;
+  color: var(--brand-accent);
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #d1fae5;
+  background: var(--status-green-bg);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--status-green-text);
+}
+
+.statusDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.dotLive {
+  background: var(--status-green);
+}
+
+.dotWait {
+  background: var(--text-muted);
+}
+
+.schemaToggle {
+  display: inline-flex;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 6px 13px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.schemaToggle:hover {
+  background: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 14px 14px 8px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}

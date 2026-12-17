@@ -1,0 +1,183 @@
+.sidebar {
+  width: 232px;
+  flex-shrink: 0;
+  background: var(--bg-sidebar);
+  display: flex;
+  flex-direction: column;
+  padding: 18px 14px;
+  gap: 22px;
+  color: var(--text-sidebar);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 4px 6px;
+}
+
+.logoMark {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #6366f1 0%, #3b82f6 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.brandName {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+
+.brandSub {
+  font-size: 11px;
+  color: var(--text-sidebar-muted);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.navItem,
+.newChatBtn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-sidebar);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.18s var(--ease), color 0.18s var(--ease), border-color 0.18s var(--ease);
+}
+
+.navItem:hover,
+.newChatBtn:hover {
+  background: var(--bg-sidebar-hover);
+  color: #ffffff;
+}
+
+.navActive {
+  background: var(--bg-sidebar-elevated);
+  border-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.newChatBtn {
+  margin-top: 8px;
+  border: 1px dashed rgba(255, 255, 255, 0.16);
+  color: var(--text-sidebar);
+}
+
+.navIcon {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+  opacity: 0.9;
+}
+
+.navLabel {
+  flex: 1;
+}
+
+.countBadge {
+  font-size: 11px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.promoCard {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(155deg, #242b42 0%, #1a2033 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.promoIcon {
+  font-size: 15px;
+  color: #fbbf24;
+}
+
+.promoTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.promoText {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--text-sidebar-muted);
+}
+
+.footerNote {
+  font-size: 11px;
+  color: var(--text-sidebar-muted);
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    gap: 12px;
+  }
+
+  .brand {
+    flex-shrink: 0;
+  }
+
+  .brandSub {
+    display: none;
+  }
+
+  .nav {
+    flex-direction: row;
+    align-items: center;
+    min-width: 0;
+    overflow-x: auto;
+  }
+
+  .navItem,
+  .newChatBtn {
+    width: auto;
+    padding: 6px 10px;
+    margin-top: 0;
+    white-space: nowrap;
+  }
+
+  .bottom {
+    display: none;
+  }
+}

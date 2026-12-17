@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+frontend/.env
+frontend/.env.local
+queries.log
+backend/queries.log
+scripts/eval_cache.json
+scripts/eval_results.jsonl
+frontend/node_modules/
+frontend/dist/

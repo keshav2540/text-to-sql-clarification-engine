@@ -1,0 +1,94 @@
+:root {
+  color-scheme: light;
+  --bg-page: #f5f7fb;
+  --bg-sidebar: #141928;
+  --bg-sidebar-elevated: #1e2538;
+  --bg-sidebar-hover: rgba(255, 255, 255, 0.08);
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-subtle: #f1f5f9;
+  --bg-hover: #eef2f7;
+  --bg-code: #f8fafc;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-sidebar: #cbd5e1;
+  --text-sidebar-muted: #94a3b8;
+  --accent: #141928;
+  --accent-hover: #1e2538;
+  --text-on-accent: #ffffff;
+  --brand-accent: #6366f1;
+  --accent-soft: #f1f5f9;
+  --sql-keyword: #2563eb;
+  --sql-string: #0f766e;
+  --sql-text: #1e293b;
+  --chart-bar: #4f46e5;
+  --status-green: #10b981;
+  --status-green-bg: #ecfdf5;
+  --status-green-text: #047857;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #b91c1c;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+  --radius: 14px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.16);
+  color: var(--text-primary);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

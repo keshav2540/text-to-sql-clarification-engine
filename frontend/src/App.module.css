@@ -1,0 +1,102 @@
+.shell {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+.mainArea {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: radial-gradient(circle at 85% 0%, rgba(99, 102, 241, 0.08), transparent 45%),
+    linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+}
+
+.contentGrid {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 18px;
+  padding: 10px 24px 20px;
+  overflow: hidden;
+  align-items: stretch;
+}
+
+.centerColumn {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.dbOverview {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow-y: auto;
+}
+
+.dbTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.dbGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.dbCard {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dbCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.dbTableName {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dbCount {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.dbCols {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 900px) {
+  .shell {
+    flex-direction: column;
+  }
+
+  .contentGrid {
+    padding: 8px 14px 14px;
+  }
+}
