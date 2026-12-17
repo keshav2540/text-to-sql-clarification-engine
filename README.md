@@ -1,5 +1,7 @@
 # QueryAI
 
+#live url : https://frontend-keshva.vercel.app/
+
 **QueryAI** is a full-stack web chat application that lets users ask plain-English questions about a PostgreSQL database. Before generating SQL on ambiguous questions (for example, `"Who is our best customer?"`), its **Clarification Engine** pauses and offers clickable options mapped to real schema columns and values.
 
 ## Features
