@@ -10,9 +10,9 @@ from dotenv import load_dotenv
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 BACKEND_ROOT = Path(__file__).resolve().parents[1]
 
-# Load root .env first, then optional backend/.env without overwriting existing vars.
-load_dotenv(dotenv_path=PROJECT_ROOT / ".env")
+# Load backend/.env first, then optional root .env without overwriting existing vars.
 load_dotenv(dotenv_path=BACKEND_ROOT / ".env")
+load_dotenv(dotenv_path=PROJECT_ROOT / ".env")
 
 MODEL_NAME: str = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile").strip() or "llama-3.3-70b-versatile"
 FALLBACK_MODELS: tuple[str, ...] = (
@@ -32,6 +32,7 @@ CORS_ORIGINS: list[str] = [
     for origin in os.getenv("CORS_ORIGINS", _DEFAULT_CORS).split(",")
     if origin.strip()
 ]
+CORS_ORIGIN_REGEX: str | None = os.getenv("CORS_ORIGIN_REGEX", "").strip() or None
 
 AUDIT_LOG_PATH: Path = BACKEND_ROOT / "queries.log"
 FRONTEND_DIST_DIR: Path = PROJECT_ROOT / "frontend" / "dist"

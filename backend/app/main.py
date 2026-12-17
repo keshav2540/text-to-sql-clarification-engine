@@ -10,7 +10,12 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from app.config import CORS_ORIGINS, FRONTEND_DIST_DIR, validate_required_env
+from app.config import (
+    CORS_ORIGIN_REGEX,
+    CORS_ORIGINS,
+    FRONTEND_DIST_DIR,
+    validate_required_env,
+)
 from app.routes.chat_routes import router as chat_router
 from app.routes.health_routes import router as health_router
 from app.routes.schema_routes import router as schema_router
@@ -58,7 +63,8 @@ def create_app() -> FastAPI:
     app.add_middleware(
         CORSMiddleware,
         allow_origins=CORS_ORIGINS,
-        allow_credentials=True,
+        allow_origin_regex=CORS_ORIGIN_REGEX,
+        allow_credentials=("*" not in CORS_ORIGINS),
         allow_methods=["GET", "POST", "OPTIONS"],
         allow_headers=["Content-Type"],
     )
